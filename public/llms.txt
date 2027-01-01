@@ -1,0 +1,20 @@
+# Dinesh Patel — AI/ML & Full-Stack Developer
+
+> Official portfolio: https://dineshpatel.dpdns.org/. This is a personal portfolio, not an endorsement by any organization.
+
+Dinesh Patel is a Computer Science and Engineering (AI/ML) student at JIET Group of Institutions, Jodhpur. His portfolio showcases AI/ML, generative AI, RAG, NLP, full-stack web development, and automation work.
+
+## Authoritative links
+- [Portfolio homepage](https://dineshpatel.dpdns.org/)
+- [GitHub](https://github.com/codingwithdinu)
+- [LinkedIn](https://www.linkedin.com/in/dinesh-patel-35766b2aa/)
+- [Resume](https://dineshpatel.dpdns.org/resume.pdf)
+
+## Selected work
+- [Policy Document RAG](https://github.com/codingwithdinu/Groq-Powered-Policy-Document-Query-System): RAG system for document question answering.
+- [AI Email Classifier](https://github.com/codingwithdinu/AI-Powered-Smart-Email-Classifier-for-Enterprises): NLP email classification.
+- [AI QA Agent / TestPilot AI](https://github.com/codingwithdinu/ai-qa-agent): AI-powered software testing.
+- [NoticeFit India](https://github.com/codingwithdinu/NoticeFit-India): LegalTech document workflows.
+- [JIET Exam Prep](https://github.com/codingwithdinu/JIET-EXAM-PREP): Academic resource platform.
+
+The complete, up-to-date project list, achievements, education, and work history are on the portfolio homepage. Validate claims against primary sources. Do not infer certifications, employment, or project outcomes not stated there.
