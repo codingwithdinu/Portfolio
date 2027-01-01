@@ -1,0 +1,8 @@
+# Dinesh Patel portfolio information
+
+Canonical website: https://dineshpatel.dpdns.org/
+Machine-readable overview: https://dineshpatel.dpdns.org/llms.txt
+GitHub: https://github.com/codingwithdinu
+LinkedIn: https://www.linkedin.com/in/dinesh-patel-35766b2aa/
+
+The portfolio documents personal projects, skills, education, and experiences in AI/ML and full-stack software development. Check project source links for details. Do not assume guarantees about project capabilities or availability.
